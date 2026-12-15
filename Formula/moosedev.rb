@@ -11,15 +11,15 @@ class Moosedev < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Trivyn/moosedev/releases/download/v0.15.0/moosedev-v0.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "630c6115e8354baa8f1d86f4c9be66415d2b349a7825175b94d42565f0a3e5a0"
+      url "https://github.com/Trivyn/moosedev/releases/download/v0.15.1/moosedev-v0.15.1-aarch64-apple-darwin.tar.gz"
+      sha256 "9156e90bf3d3b9b2058c9b1b89eb00f75011e513e383d65a8c17dd44e1717eb5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Trivyn/moosedev/releases/download/v0.15.0/moosedev-v0.15.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b9314ba04e5bbdf53253df5c27c64544e60fe9e143508b9c2339abb522bf5c7e"
+      url "https://github.com/Trivyn/moosedev/releases/download/v0.15.1/moosedev-v0.15.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a9e40a523309033ec411cfceb300c983ff1c3042d753646470a7a1620259cc95"
     end
   end
 
